@@ -6,7 +6,7 @@ license="${mod_license}"
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-authors="mouren"
+authors="Pixelsmith77"
 description='''
 A better loading screen.
 '''
@@ -24,10 +24,3 @@ A better loading screen.
     versionRange="[1.20.1,1.21)"
     ordering="NONE"
     side="BOTH"
-
-[[dependencies.${mod_id}]]
-    modId="cloth_config"
-    mandatory=false
-    versionRange="[11,)"
-    ordering="AFTER"
-    side="CLIENT"
