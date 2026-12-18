@@ -3,10 +3,11 @@ loaderVersion="[47,)"
 license="${mod_license}"
 
 [[mods]]
-modId="${mod_id}"
-version="${mod_version}"
-displayName="${mod_name}"
+modId="betterloadingscreen"
+version="1.0.0"
+displayName="Better Loading Screen"
 authors="Pixelsmith77"
+displayTest="IGNORE_ALL_VERSION"
 description='''
 A better loading screen.
 '''
@@ -16,11 +17,11 @@ A better loading screen.
     mandatory=true
     versionRange="[47,)"
     ordering="NONE"
-    side="BOTH"
+    side="CLIENT"
 
 [[dependencies.${mod_id}]]
     modId="minecraft"
     mandatory=true
     versionRange="[1.20.1,1.21)"
     ordering="NONE"
-    side="BOTH"
+    side="CLIENT"
