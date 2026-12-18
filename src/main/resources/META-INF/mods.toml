@@ -4,7 +4,7 @@ license="${mod_license}"
 
 [[mods]]
 modId="betterloadingscreen"
-version="1.0.0"
+version="${mod_version}"
 displayName="Better Loading Screen"
 authors="Pixelsmith77"
 displayTest="IGNORE_ALL_VERSION"
